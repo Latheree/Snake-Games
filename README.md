@@ -18,3 +18,4 @@ python3 -m http.server 8000
 - Speed up as the score grows
 - Wrap-around walls
 - Sound effects
+- Points
