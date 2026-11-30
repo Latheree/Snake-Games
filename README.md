@@ -1,4 +1,4 @@
-# Snake Mini
+# Snake Mini Game
 
 A tiny Snake game in plain HTML, CSS and JavaScript. No build step, no dependencies.
 
